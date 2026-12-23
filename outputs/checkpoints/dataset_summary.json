@@ -1,0 +1,24 @@
+{
+  "n_observations": 30000,
+  "n_raw_columns": 82,
+  "n_predictors_primary": 75,
+  "n_numeric_predictors": 61,
+  "n_categorical_predictors": 14,
+  "missing_values_total": 0,
+  "default_count": 8339,
+  "non_default_count": 21661,
+  "default_rate": 0.27796666666666664,
+  "primary_age_cutoff": 30,
+  "age_cutoffs": [
+    26,
+    28,
+    30,
+    32,
+    35
+  ],
+  "gender_counts": {
+    "Male": 16882,
+    "Female": 13029,
+    "Non Binary": 89
+  }
+}

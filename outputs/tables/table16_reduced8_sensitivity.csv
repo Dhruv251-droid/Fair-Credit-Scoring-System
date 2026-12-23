@@ -1,0 +1,11 @@
+Model,Rank_14_Criteria,Rank_8_Criteria,Change
+LR,1,1,0
+HGB,2,2,0
+LGBM,3,3,0
+GB,4,4,0
+ET,5,5,0
+RF,6,7,1
+XGB,7,6,-1
+SVM,8,8,0
+MLP,9,9,0
+DT,10,10,0

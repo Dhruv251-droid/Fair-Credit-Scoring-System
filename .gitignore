@@ -1,0 +1,23 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Node.js / Vite / Next.js
+node_modules/
+dist/
+.next/
+out/
+
+# Secrets, local env, and platform links
+.env
+.env.*
+!.env.example
+.vercel/
+.neon/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

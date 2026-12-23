@@ -1,0 +1,16 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count_logical": 12,
+  "python_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+  "numpy_version": "2.5.5",
+  "pandas_version": "3.1.2",
+  "shap_version": "0.54.1",
+  "train_timing_repeats": 3,
+  "infer_warmup_repeats": 5,
+  "infer_timing_repeats": 20,
+  "shap_bg_samples": 100,
+  "shap_eval_samples": 200,
+  "shap_max_evals_per_row": 151,
+  "shap_seed": 42
+}
